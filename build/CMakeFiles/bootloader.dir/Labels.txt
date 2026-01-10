@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/CMakeFiles/bootloader
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/CMakeFiles/bootloader.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/CMakeFiles/bootloader-complete.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

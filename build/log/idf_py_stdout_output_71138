@@ -1,0 +1,18 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader && /home/javier/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/javier/Documentos/teclado/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader/bootloader.bin
+Bootloader binary size 0x5320 bytes. 0x2ce0 bytes (35%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/ble_hidd_demo_main.c.obj
+[5/9] Linking C static library esp-idf/main/libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+[7/9] Linking CXX executable hidd_demos.elf
+[8/9] Generating binary image from built executable
+esptool v5.2.dev1
+Creating ESP32S3 image...
+Merged 2 ELF sections.
+Successfully created ESP32S3 image.
+Generated /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/hidd_demos.bin
+[9/9] cd /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build && /home/javier/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/javier/Documentos/teclado/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/partition_table/partition-table.bin /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/hidd_demos.bin
+hidd_demos.bin binary size 0x9d960 bytes. Smallest app partition is 0x100000 bytes. 0x626a0 bytes (38%) free.

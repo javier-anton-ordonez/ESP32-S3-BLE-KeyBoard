@@ -1,0 +1,8 @@
+Command: ninja all
+[1/4] cd /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build && /home/javier/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/javier/Documentos/teclado/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/partition_table/partition-table.bin /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/hidd_demos.bin
+hidd_demos.bin binary size 0x9d930 bytes. Smallest app partition is 0x100000 bytes. 0x626d0 bytes (38%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader && /home/javier/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/javier/Documentos/teclado/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/javier/Documentos/teclado/ESP32-S3-BLE-KeyBoard/build/bootloader/bootloader.bin
+Bootloader binary size 0x5320 bytes. 0x2ce0 bytes (35%) free.
+[3/4] No install step for 'bootloader'
+[4/4] Completed 'bootloader'
